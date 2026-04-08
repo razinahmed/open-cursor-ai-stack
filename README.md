@@ -1,0 +1,1 @@
+# open-cursor-ai-stack
