@@ -1,0 +1,4 @@
+llms:
+  - name: llama3-local
+    provider: ollama
+    url: http://localhost:11434
